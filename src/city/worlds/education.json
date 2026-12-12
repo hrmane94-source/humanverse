@@ -1,0 +1,202 @@
+{
+  "id": "education",
+  "title": "Underprivileged Kids",
+  "districtLabel": "Education Inequality · District 01",
+  "character": {
+    "name": "Asha",
+    "age": 13,
+    "bio": "Class 8 student living at the edge of the eastern ring road. Her mother irons clothes at a nearby apartment gate; her younger brother Aarav is seven.",
+    "initialMeters": {
+      "hope": 58,
+      "learning": 52,
+      "health": 62,
+      "money": 30
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "dayLabel": "Monday · 6:15 AM",
+      "title": "The Water Queue Before First Bell",
+      "text": "The municipal tanker arrives late at the lane corner. Your mother's knees are aching, and Aarav still needs his shirt rinsed before school. If you wait for the second fill, you will miss the morning assembly and your maths revision quiz.",
+      "choices": [
+        {
+          "id": "s1-c1",
+          "label": "Wait for the tanker and carry two steel pots home first",
+          "locked": false,
+          "effects": { "hope": -3, "learning": -6, "health": -4, "money": 2 },
+          "touches": ["poverty", "women"],
+          "next": "scene-2"
+        },
+        {
+          "id": "s1-c2",
+          "label": "Fill one small bucket, run straight to school, and revise on the steps",
+          "locked": false,
+          "effects": { "hope": 4, "learning": 8, "health": -3, "money": 0 },
+          "touches": ["education", "mental"],
+          "next": "scene-2"
+        },
+        {
+          "id": "s1-c3",
+          "label": "Take the shared rickshaw to arrive dry and on time (Rs. 20 each way)",
+          "locked": true,
+          "barrier": "Weekly household cash is kept strictly for cooking gas and rice. Daily transport fare is out of reach.",
+          "effects": { "hope": 0, "learning": 0, "health": 0, "money": 0 },
+          "touches": ["poverty"],
+          "next": "scene-2"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "dayLabel": "Tuesday · 11:30 AM",
+      "title": "Sixty Desks, One Science Book",
+      "text": "Your municipal classroom has sixty-four students today after two rooms were closed for leaking ceilings. The teacher writes rapidly from a faded guide. Three girls at the back share one torn science textbook. Your friend Nisha whispers that she is stopping school next month to help at home.",
+      "choices": [
+        {
+          "id": "s2-c1",
+          "label": "Copy the diagrams into Nisha's notebook too so she does not fall behind",
+          "locked": false,
+          "effects": { "hope": 6, "learning": 5, "health": 0, "money": 0 },
+          "touches": ["women", "education"],
+          "next": "scene-3"
+        },
+        {
+          "id": "s2-c2",
+          "label": "Ask the teacher after class if you can borrow the spare workbook overnight",
+          "locked": false,
+          "effects": { "hope": 4, "learning": 9, "health": 0, "money": 0 },
+          "touches": ["education"],
+          "next": "scene-3"
+        },
+        {
+          "id": "s2-c3",
+          "label": "Enrol in the evening coaching batch (Rs. 900/month fee)",
+          "locked": true,
+          "barrier": "Private after-school tuition costs nearly a quarter of your mother's monthly earnings.",
+          "effects": { "hope": 0, "learning": 0, "health": 0, "money": 0 },
+          "touches": ["poverty", "education"],
+          "next": "scene-3"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "dayLabel": "Wednesday · 4:40 PM",
+      "title": "The Homework Link on One Cracked Screen",
+      "text": "Your English teacher sent a voice note and worksheet PDF to the parents' WhatsApp group. Your father's basic phone stays at the construction site until 8 PM, and the prepaid pack has only 180 MB left for the week.",
+      "choices": [
+        {
+          "id": "s3-c1",
+          "label": "Wait outside the corner grocery shop where your cousin lets you read it for ten minutes",
+          "locked": false,
+          "effects": { "hope": 2, "learning": 7, "health": -2, "money": 0 },
+          "touches": ["digital", "education"],
+          "next": "scene-4"
+        },
+        {
+          "id": "s3-c2",
+          "label": "Skip the video note and write the answers from memory using yesterday's notes",
+          "locked": false,
+          "effects": { "hope": -4, "learning": 2, "health": 2, "money": 0 },
+          "touches": ["digital", "mental"],
+          "next": "scene-4"
+        },
+        {
+          "id": "s3-c3",
+          "label": "Use a personal tablet with home Wi-Fi for the online quiz",
+          "locked": true,
+          "barrier": "There is no home Wi-Fi or spare device. Four people rely on one shared phone after work hours.",
+          "effects": { "hope": 0, "learning": 0, "health": 0, "money": 0 },
+          "touches": ["digital", "poverty"],
+          "next": "scene-4"
+        }
+      ]
+    },
+    {
+      "id": "scene-4",
+      "dayLabel": "Thursday · 1:15 PM",
+      "title": "The Staircase & the Empty Seat",
+      "text": "During lunch break, you notice Rohan from Class 7 waiting outside the ground-floor veranda. He uses crutches after a childhood polio injury; today the only working toilet tap is up a broken flight of concrete steps with no handrail.",
+      "choices": [
+        {
+          "id": "s4-c1",
+          "label": "Bring water down in a clean bottle and ask the senior monitor to report the tap",
+          "locked": false,
+          "effects": { "hope": 7, "learning": -2, "health": 2, "money": 0 },
+          "touches": ["accessibility", "education"],
+          "next": "scene-5"
+        },
+        {
+          "id": "s4-c2",
+          "label": "Stay at your desk to finish the Hindi essay before the afternoon bell",
+          "locked": false,
+          "effects": { "hope": -4, "learning": 6, "health": 0, "money": 0 },
+          "touches": ["accessibility", "mental"],
+          "next": "scene-5"
+        }
+      ]
+    },
+    {
+      "id": "scene-5",
+      "dayLabel": "Friday · 5:20 PM",
+      "title": "A Scholarship Paper Missing One Stamp",
+      "text": "The state girl-child scholarship portal closes tomorrow evening. When your mother visits the local kiosk, the operator says your bank passbook and school ID spell your surname differently by one letter. Fixing it needs a half-day visit to the taluka office.",
+      "choices": [
+        {
+          "id": "s5-c1",
+          "label": "Go with your mother tomorrow morning even if she loses a half-day of ironing wages",
+          "locked": false,
+          "effects": { "hope": 6, "learning": 4, "health": -3, "money": -9 },
+          "touches": ["poverty", "women", "digital"],
+          "next": "scene-6"
+        },
+        {
+          "id": "s5-c2",
+          "label": "Let this cycle pass and ask the school clerk if the name can be corrected next term",
+          "locked": false,
+          "effects": { "hope": -8, "learning": -3, "health": 2, "money": 4 },
+          "touches": ["poverty", "mental"],
+          "next": "scene-6"
+        },
+        {
+          "id": "s5-c3",
+          "label": "Upload verified documents smoothly from home and pay the kiosk service fee",
+          "locked": true,
+          "barrier": "Document mismatches across paper and digital IDs disproportionately block low-income families who cannot afford unpaid leave.",
+          "effects": { "hope": 0, "learning": 0, "health": 0, "money": 0 },
+          "touches": ["digital", "poverty"],
+          "next": "scene-6"
+        }
+      ]
+    },
+    {
+      "id": "scene-6",
+      "dayLabel": "Saturday · 8:40 PM",
+      "title": "Under the Community Lantern",
+      "text": "A voltage drop dims the lane bulbs again. Down the alley, two volunteer college students have opened a tiny tin-roofed reading room with a rechargeable solar lamp and three mats on the floor. Tomorrow is the unit test.",
+      "choices": [
+        {
+          "id": "s6-c1",
+          "label": "Bring Aarav and study under the solar lamp with the community volunteers",
+          "locked": false,
+          "effects": { "hope": 10, "learning": 10, "health": 2, "money": 0 },
+          "touches": ["education", "mental"],
+          "next": "end"
+        },
+        {
+          "id": "s6-c2",
+          "label": "Stay home by candle glow so you can watch the stove while your mother rests",
+          "locked": false,
+          "effects": { "hope": 3, "learning": 4, "health": -3, "money": 2 },
+          "touches": ["poverty", "women"],
+          "next": "end"
+        }
+      ]
+    }
+  ],
+  "ending": {
+    "headline": "Talent was never what Asha lacked.",
+    "reflection": "Across a single week, every 'simple' school task depended on water timing, one shared phone, unpaid wages, and stairs built without ramps. When one support arrives—like a shared solar reading room or a waived fee—the whole household breathes easier."
+  }
+}

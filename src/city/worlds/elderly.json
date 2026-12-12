@@ -1,0 +1,184 @@
+{
+  "id": "elderly",
+  "title": "Elderly Neglect",
+  "districtLabel": "Elderly Care · District 03",
+  "character": {
+    "name": "Kamla Devi (Dadi)",
+    "age": 72,
+    "bio": "Retired tailor living alone in a second-floor walk-up apartment. Her son works in another city and calls on Sundays.",
+    "initialMeters": {
+      "hope": 52,
+      "learning": 45,
+      "health": 50,
+      "money": 42
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "dayLabel": "Monday · 8:30 AM",
+      "title": "Thirty-Six Steps Without a Railing",
+      "text": "Your blood pressure tablets finish today. Getting to the Jan Aushadhi pharmacy across the street means descending thirty-six narrow concrete stairs whose corridor light bulb fused last week.",
+      "choices": [
+        {
+          "id": "e1-c1",
+          "label": "Climb down slowly holding the wall and take a rest on the landing",
+          "locked": false,
+          "effects": { "hope": 2, "learning": 0, "health": -4, "money": 2 },
+          "touches": ["accessibility", "elderly"],
+          "next": "scene-2"
+        },
+        {
+          "id": "e1-c2",
+          "label": "Wait until the building watchman passes by so you can pay him a small tip to fetch them",
+          "locked": false,
+          "effects": { "hope": 4, "learning": 0, "health": 3, "money": -4 },
+          "touches": ["elderly", "poverty"],
+          "next": "scene-2"
+        },
+        {
+          "id": "e1-c3",
+          "label": "Schedule a visiting nurse and elevator-assisted physiotherapy package",
+          "locked": true,
+          "barrier": "Regular home-care visits cost more than half your monthly pension.",
+          "effects": { "hope": 0, "learning": 0, "health": 0, "money": 0 },
+          "touches": ["poverty", "elderly"],
+          "next": "scene-2"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "dayLabel": "Tuesday · 11:00 AM",
+      "title": "The Fingerprint Scanner Rejects Calluses",
+      "text": "At the bank counter for annual life-certificate verification, forty years of holding tailoring shears have worn your fingertips smooth. After four failed scans, the queue behind you grows impatient.",
+      "choices": [
+        {
+          "id": "e2-c1",
+          "label": "Politely insist on the alternate iris scan or paper-witness form listed on the notice",
+          "locked": false,
+          "effects": { "hope": 6, "learning": 7, "health": -2, "money": 0 },
+          "touches": ["digital", "accessibility"],
+          "next": "scene-3"
+        },
+        {
+          "id": "e2-c2",
+          "label": "Step aside quietly and decide to try again tomorrow when the clerk is less rushed",
+          "locked": false,
+          "effects": { "hope": -7, "learning": 0, "health": -3, "money": 0 },
+          "touches": ["mental", "digital"],
+          "next": "scene-3"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "dayLabel": "Wednesday · 3:15 PM",
+      "title": "A Friendly Caller About 'Blocked Pension KYC'",
+      "text": "Your phone rings with an urgent voice claiming your pension will pause tonight unless you read back the six-digit code that just arrived by SMS.",
+      "choices": [
+        {
+          "id": "e3-c1",
+          "label": "Hang up at once and double-check with the bank branch or Elderline 14567",
+          "locked": false,
+          "effects": { "hope": 7, "learning": 8, "health": 2, "money": 0 },
+          "touches": ["cybercrime", "elderly"],
+          "next": "scene-4"
+        },
+        {
+          "id": "e3-c2",
+          "label": "Feel rattled all evening and keep the phone switched off until your son calls",
+          "locked": false,
+          "effects": { "hope": -5, "learning": 2, "health": -3, "money": 0 },
+          "touches": ["mental", "cybercrime"],
+          "next": "scene-4"
+        },
+        {
+          "id": "e3-c3",
+          "label": "Install a paid family cybersecurity monitor on a dedicated desktop",
+          "locked": true,
+          "barrier": "No computer or technical caregiver lives nearby to set up or maintain security tools.",
+          "effects": { "hope": 0, "learning": 0, "health": 0, "money": 0 },
+          "touches": ["digital", "elderly"],
+          "next": "scene-4"
+        }
+      ]
+    },
+    {
+      "id": "scene-4",
+      "dayLabel": "Thursday · 5:30 PM",
+      "title": "Four Walls at Dusk",
+      "text": "The afternoon stretches quietly. Nobody has spoken to you in person since Tuesday morning. The television repeats the same news ticker; your knees feel stiffer when you stay seated all day.",
+      "choices": [
+        {
+          "id": "e4-c1",
+          "label": "Carry your walking stick to the corner park bench and chat with the vegetable vendor",
+          "locked": false,
+          "effects": { "hope": 8, "learning": 2, "health": 5, "money": 0 },
+          "touches": ["mental", "elderly"],
+          "next": "scene-5"
+        },
+        {
+          "id": "e4-c2",
+          "label": "Stay upstairs mending an old blouse to keep your hands busy",
+          "locked": false,
+          "effects": { "hope": -4, "learning": 1, "health": -4, "money": 2 },
+          "touches": ["mental"],
+          "next": "scene-5"
+        }
+      ]
+    },
+    {
+      "id": "scene-5",
+      "dayLabel": "Friday · 10:20 AM",
+      "title": "Understanding the Clinic Discharge Sheet",
+      "text": "The clinic doctor scribbled three new tablet timings in cramped English abbreviations. The pharmacist only has time to say 'after food'.",
+      "choices": [
+        {
+          "id": "e5-c1",
+          "label": "Ask your young neighbour upstairs to mark sun and moon symbols on the strips",
+          "locked": false,
+          "effects": { "hope": 7, "learning": 6, "health": 7, "money": 0 },
+          "touches": ["elderly", "accessibility"],
+          "next": "scene-6"
+        },
+        {
+          "id": "e5-c2",
+          "label": "Guess from the colour of the boxes so you do not bother anyone",
+          "locked": false,
+          "effects": { "hope": -4, "learning": -2, "health": -7, "money": 0 },
+          "touches": ["mental", "elderly"],
+          "next": "scene-6"
+        }
+      ]
+    },
+    {
+      "id": "scene-6",
+      "dayLabel": "Saturday · 4:45 PM",
+      "title": "The Neighbourhood Senior Circle",
+      "text": "At the community hall on the ground floor, three retired teachers and two college volunteers have started a Saturday tea-and-tech hour—teaching safe phone habits and sharing stories.",
+      "choices": [
+        {
+          "id": "e6-c1",
+          "label": "Join the circle and offer to teach simple hand-stitching next week",
+          "locked": false,
+          "effects": { "hope": 12, "learning": 8, "health": 6, "money": 0 },
+          "touches": ["elderly", "mental", "digital"],
+          "next": "end"
+        },
+        {
+          "id": "e6-c2",
+          "label": "Watch from the doorway briefly and return home before evening traffic picks up",
+          "locked": false,
+          "effects": { "hope": 2, "learning": 2, "health": 1, "money": 0 },
+          "touches": ["mental", "accessibility"],
+          "next": "end"
+        }
+      ]
+    }
+  ],
+  "ending": {
+    "headline": "Dignity grows when a neighbourhood makes room for its elders.",
+    "reflection": "Loneliness, worn fingerprints on biometric scanners, unlabelled medicine strips, and confusing KYC calls rarely make headlines—yet small, human neighbourhood bridges transform an entire week."
+  }
+}

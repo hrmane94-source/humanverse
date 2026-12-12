@@ -1,0 +1,6 @@
+{
+  "name": "The Humanverse",
+  "description": "An interactive museum scroll film and neon night city exploring real social issues across India through human stories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

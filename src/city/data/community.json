@@ -1,0 +1,27 @@
+{
+  "sampleLabel": "SAMPLE DATA",
+  "note": "SAMPLE DATA — illustrative prototype metrics only, not live user tracking.",
+  "worldsCompleted": 1482,
+  "mostVisitedDistrict": {
+    "id": "education",
+    "name": "Education Inequality (Underprivileged Kids)",
+    "sharePercent": 42
+  },
+  "activeDistrictsUnlocked": 3,
+  "totalDistricts": 8,
+  "districtBreakdown": [
+    { "id": "education", "name": "Education Inequality", "sampleRuns": 622, "status": "Playable" },
+    { "id": "digital", "name": "Digital Illiteracy", "sampleRuns": 489, "status": "Playable" },
+    { "id": "elderly", "name": "Elderly Neglect", "sampleRuns": 371, "status": "Playable" },
+    { "id": "women", "name": "Women's Safety", "sampleRuns": 0, "status": "Opening soon" },
+    { "id": "mental", "name": "Mental Health", "sampleRuns": 0, "status": "Opening soon" },
+    { "id": "poverty", "name": "Poverty & Food", "sampleRuns": 0, "status": "Opening soon" },
+    { "id": "accessibility", "name": "Accessibility", "sampleRuns": 0, "status": "Opening soon" },
+    { "id": "cybercrime", "name": "Cybercrime Awareness", "sampleRuns": 0, "status": "Opening soon" }
+  ],
+  "recentNotes": [
+    "Sample reflection · Education: 'Seeing the evening class option locked made the barrier click immediately.'",
+    "Sample reflection · Digital Divide: 'Sharing one phone across four family members slows every form down.'",
+    "Sample reflection · Elderly Care: 'Biometric failure on rough fingers is a detail nobody notices until it happens.'"
+  ]
+}

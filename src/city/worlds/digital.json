@@ -1,0 +1,193 @@
+{
+  "id": "digital",
+  "title": "Digital Divide",
+  "districtLabel": "Digital Illiteracy · District 02",
+  "character": {
+    "name": "Ravi",
+    "age": 19,
+    "bio": "First-year B.Com student and part-time shop helper. Four people in his family share one cracked 4G handset with 1.5 GB daily data.",
+    "initialMeters": {
+      "hope": 54,
+      "learning": 50,
+      "health": 60,
+      "money": 36
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "dayLabel": "Monday · 7:45 AM",
+      "title": "One OTP, Four Schedules",
+      "text": "The ration shop queue opens in twenty minutes, and your grandmother's pension SMS alert is expected on the same SIM card you need for your college attendance portal.",
+      "choices": [
+        {
+          "id": "d1-c1",
+          "label": "Leave the phone with your grandmother and walk to college hoping the clerk marks you manually",
+          "locked": false,
+          "effects": { "hope": 3, "learning": -5, "health": -2, "money": 2 },
+          "touches": ["elderly", "education"],
+          "next": "scene-2"
+        },
+        {
+          "id": "d1-c2",
+          "label": "Take the phone for your morning portal check-in and ask the ration queue to wait",
+          "locked": false,
+          "effects": { "hope": -3, "learning": 6, "health": 0, "money": -2 },
+          "touches": ["digital", "elderly"],
+          "next": "scene-2"
+        },
+        {
+          "id": "d1-c3",
+          "label": "Use a separate smartphone and secondary SIM for family errands",
+          "locked": true,
+          "barrier": "A second handset and monthly recharge plan are outside the household's budget.",
+          "effects": { "hope": 0, "learning": 0, "health": 0, "money": 0 },
+          "touches": ["poverty", "digital"],
+          "next": "scene-2"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "dayLabel": "Tuesday · 1:10 PM",
+      "title": "Desktop-Only Exam Portal",
+      "text": "The university scholarship upload page breaks on a 5-inch mobile browser: the submit button slides off-screen. The neighbourhood cyber-café charges Rs. 80 per half-hour plus printing.",
+      "choices": [
+        {
+          "id": "d2-c1",
+          "label": "Pay the cyber-café operator so the PDF uploads cleanly before deadline",
+          "locked": false,
+          "effects": { "hope": 5, "learning": 4, "health": 0, "money": -8 },
+          "touches": ["poverty", "digital"],
+          "next": "scene-3"
+        },
+        {
+          "id": "d2-c2",
+          "label": "Ask a senior in the college computer lab if you can squeeze in during lunch break",
+          "locked": false,
+          "effects": { "hope": 4, "learning": 7, "health": -2, "money": 0 },
+          "touches": ["education", "digital"],
+          "next": "scene-3"
+        },
+        {
+          "id": "d2-c3",
+          "label": "Upload cleanly from a home laptop with scanned IDs",
+          "locked": true,
+          "barrier": "No computer exists at home; campus lab terminals are locked after 4 PM.",
+          "effects": { "hope": 0, "learning": 0, "health": 0, "money": 0 },
+          "touches": ["poverty", "education"],
+          "next": "scene-3"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "dayLabel": "Wednesday · 6:05 PM",
+      "title": "A Suspicious 'Part-Time Data Entry' Link",
+      "text": "A WhatsApp forward promises Rs. 600 a day for typing forms from home, asking for a small Rs. 199 'registration KYC' via UPI link. Two classmates nearly clicked it yesterday.",
+      "choices": [
+        {
+          "id": "d3-c1",
+          "label": "Warn your classmates, block the sender, and show them how to report scams on 1930",
+          "locked": false,
+          "effects": { "hope": 7, "learning": 6, "health": 2, "money": 0 },
+          "touches": ["cybercrime", "digital"],
+          "next": "scene-4"
+        },
+        {
+          "id": "d3-c2",
+          "label": "Ignore the message silently so you do not waste evening shift time",
+          "locked": false,
+          "effects": { "hope": -2, "learning": 1, "health": 0, "money": 3 },
+          "touches": ["cybercrime", "mental"],
+          "next": "scene-4"
+        }
+      ]
+    },
+    {
+      "id": "scene-4",
+      "dayLabel": "Thursday · 4:20 PM",
+      "title": "Forms Without Audio or Clear Labels",
+      "text": "At the stationery counter, a neighbour with low vision asks you to help read a municipal water bill app because every icon is an unlabelled image and the font refuses to zoom.",
+      "choices": [
+        {
+          "id": "d4-c1",
+          "label": "Walk him through the steps slowly and write the helpline numbers large on paper",
+          "locked": false,
+          "effects": { "hope": 8, "learning": 3, "health": 2, "money": -2 },
+          "touches": ["accessibility", "digital"],
+          "next": "scene-5"
+        },
+        {
+          "id": "d4-c2",
+          "label": "Enter the details quickly for him so he catches his bus",
+          "locked": false,
+          "effects": { "hope": 2, "learning": 0, "health": 0, "money": 0 },
+          "touches": ["accessibility"],
+          "next": "scene-5"
+        }
+      ]
+    },
+    {
+      "id": "scene-5",
+      "dayLabel": "Friday · 8:50 PM",
+      "title": "Zero Data Left Before Midnight",
+      "text": "The spreadsheet module your internship test requires needs a 400 MB download, and the phone's daily data cap hit zero during your sister's online class.",
+      "choices": [
+        {
+          "id": "d5-c1",
+          "label": "Buy an emergency Rs. 29 data top-up out of your dinner savings",
+          "locked": false,
+          "effects": { "hope": 3, "learning": 8, "health": -3, "money": -5 },
+          "touches": ["poverty", "education", "digital"],
+          "next": "scene-6"
+        },
+        {
+          "id": "d5-c2",
+          "label": "Wait until midnight reset and practise formulas on notebook paper first",
+          "locked": false,
+          "effects": { "hope": -2, "learning": 4, "health": -4, "money": 2 },
+          "touches": ["mental", "education"],
+          "next": "scene-6"
+        },
+        {
+          "id": "d5-c3",
+          "label": "Switch to unlimited fibre broadband at home",
+          "locked": true,
+          "barrier": "Broadband installation deposits and monthly bills are built for salaried households.",
+          "effects": { "hope": 0, "learning": 0, "health": 0, "money": 0 },
+          "touches": ["poverty", "digital"],
+          "next": "scene-6"
+        }
+      ]
+    },
+    {
+      "id": "scene-6",
+      "dayLabel": "Saturday · 5:00 PM",
+      "title": "The Community Digital Desk",
+      "text": "A local library opens two donated laptops on Saturday evenings with peer mentors teaching practical spreadsheets, scam checks, and government portals.",
+      "choices": [
+        {
+          "id": "d6-c1",
+          "label": "Attend the session and bring your sister along to try typing on a real keyboard",
+          "locked": false,
+          "effects": { "hope": 10, "learning": 10, "health": 3, "money": 0 },
+          "touches": ["digital", "education", "women"],
+          "next": "end"
+        },
+        {
+          "id": "d6-c2",
+          "label": "Pick up an extra evening delivery shift instead to recover the week's cash",
+          "locked": false,
+          "effects": { "hope": 1, "learning": 2, "health": -3, "money": 8 },
+          "touches": ["poverty", "mental"],
+          "next": "end"
+        }
+      ]
+    }
+  ],
+  "ending": {
+    "headline": "A phone in the pocket is not yet digital inclusion.",
+    "reflection": "When essential scholarships, pensions, and jobs assume home laptops, high-speed fibre, and fluent scam awareness, shared handsets leave entire families one OTP away from being locked out."
+  }
+}
